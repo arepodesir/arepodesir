@@ -1,0 +1,13 @@
+{:updates
+ [{:platform "Twitter/X"
+   :icon "🐦"
+   :message "Working on LOGOS OS - a distributed virtual operating system"
+   :link "https://twitter.com/arepodesir"}
+  {:platform "LinkedIn"
+   :icon "💼"
+   :message "Open to collaboration on systems programming projects"
+   :link "https://linkedin.com/in/arepodesir"}
+  {:platform "Blog"
+   :icon "📝"
+   :message "New post: Functional EDN & Babashka README Generation"
+   :link "https://whoisarepo.space/blog"}]}

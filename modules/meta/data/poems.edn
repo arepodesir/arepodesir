@@ -1,0 +1,21 @@
+{:phaneron-canticle
+ {:title "I Am Who I Am (Phaneron Canticle)"
+  :form "Recursive Litany"
+  :year "2024"
+  :theme "Identity, Presence & Ontological Anchoring"
+  :excerpt "I am who I am / & who I am is what I am / & who I am is where I am / & who I am is when I am / & who I am is why I am."
+  :url "https://whoisarepo.space"}
+ :quiet-machine
+ {:title "To Forge a Better Phaneron"
+  :form "Prose Poem"
+  :year "2025"
+  :theme "Humane Technology & Craft"
+  :excerpt "Not every instrument demands attention; the truest ones return silence, agency, and room to breathe."
+  :url "https://logos.computer/manifesto"}
+ :haiti-luminance
+ {:title "Kouri Pou Limyè (Run Toward Light)"
+  :form "Trilingual Verse (HT/FR/EN)"
+  :year "2025"
+  :theme "Diaspora Resilience & Cultural Memory"
+  :excerpt "Nan mitan lannwit lan, nou kenbe flanbo a — between Port-au-Prince and Atlanta, every syllable remembers home."
+  :url "https://desirablesolutions.com"}}

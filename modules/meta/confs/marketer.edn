@@ -1,0 +1,25 @@
+{:projects
+ [:dr-kait-whitcomb :logos-computer :hope :kpax],
+ :writings
+ [:clinical-brand-copy :teleological-manifesto],
+ :theme :theme,
+ :skills
+ [:digital-marketing
+  :editorial-copy
+  :design-systems
+  :sales
+  :communications],
+ :experiences
+ [:desirable-solutions :dellemc :randstad :kindred-hospice],
+ :certifications [:a :security :project :network],
+ :education
+ [:western-governors-university
+  :bloom-institute-of-technology],
+ :profiles [:github :linkedin :instagram :devto :upwork],
+ :tag "MARKETER",
+ :languages [:spanish :french :haitian-creole :english],
+ :contact :contact,
+ :metadata
+ {:mach 1.0,
+  :profession "Digital Marketer & Brand Strategist",
+  :description "Hello, world! I’m a digital marketer and creative technologist who pairs human-centered storytelling with measurable technical execution. From launching bespoke SEO-ready Astro marketing sites like Dr. Kait Whitcomb’s practice to shaping brand voice, conversion funnels, and multilingual campaigns at Desirable Solutions, I connect strategy, copy, design, and analytics into cohesive growth systems. I’m eager to help mission-driven brands and employers reach the right audience with clarity and measurable impact."}}

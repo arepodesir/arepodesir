@@ -1,0 +1,23 @@
+{:schema/namespace :app
+ :schema/version "1.0.0"
+ :schema/ref "scripts/utils/schema.clj"
+ :app/metadata {:project :string
+                :author :string
+                :build-label :string
+                :description :string
+                :licenses [:string]
+                :schema {:routes {:target :string
+                                  :sections [:string]}}}
+ :app/defaults {:extension :string
+                :out :string
+                :src-dir :string}
+ :app/modules {:docs {:path "modules/docs"
+                      :schema-ref :docs/readme
+                      :runtime :babashka}
+               :meta {:path "modules/meta"
+                      :schema-ref :meta/conf
+                      :runtime :babashka
+                      :dist-dir "assets/pdfs"}
+               :schemas {:path "modules/schemas"
+                         :runtime :edn}}
+ :app/routes :routes/schema}

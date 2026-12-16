@@ -1,0 +1,6 @@
+{:plugins
+ [{:name "Dev Quote"
+   :type "quote"
+   :url "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"
+   :alt "Random Dev Quote"
+   :align "center"}]}

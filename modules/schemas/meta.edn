@@ -1,0 +1,59 @@
+{:schema/namespace :meta
+ :schema/version "1.0.0"
+ :meta/conf {:projects [:keyword]
+             :theme :keyword
+             :skills [:keyword]
+             :experiences [:keyword]
+             :certifications [:keyword]
+             :education [:keyword]
+             :profiles [:keyword]
+             :poems {:optional true :type [:keyword]}
+             :writings {:optional true :type [:keyword]}
+             :scores {:optional true :type [:keyword]}
+             :tag :string
+             :languages [:keyword]
+             :contact :keyword
+             :metadata :meta/metadata}
+ :meta/poem {:title :string
+             :form :string
+             :year :string
+             :theme :string
+             :excerpt :string
+             :url {:optional true :type :string}}
+ :meta/writing {:title :string
+                :kind :string
+                :date :string
+                :publication :string
+                :summary :string
+                :url {:optional true :type :string}}
+ :meta/score {:title :string
+              :key :string
+              :voicing :string
+              :year :string
+              :note :string
+              :url :string}
+ :meta/metadata {:mach :number
+                 :profession :string
+                 :description :string
+                 :name {:optional true :type :string}
+                 :tag {:optional true :type :string}}
+ :meta/project {:name :string
+                :description :string
+                :summary :string
+                :date :string
+                :url :string
+                :tags {:optional true :type [:string]}}
+ :meta/experience {:company :string
+                   :position :string
+                   :location :string
+                   :date :string
+                   :summary :string
+                   :url {:href :string}}
+ :meta/skill {:visible :boolean
+              :name :string
+              :level :int
+              :professions {:optional true :type [:string]}
+              :keywords [:string]}
+ :meta/build {:dist-dir "assets/pdfs"
+              :template "resume"
+              :formats [:yaml :pdf :png :html]}}

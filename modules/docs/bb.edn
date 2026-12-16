@@ -1,0 +1,20 @@
+{:paths ["src" "test"]
+ :tasks
+ {:requires ([docs.cli :as cli])
+
+  readme:build
+  {:doc "Generate README.md from EDN configs in confs/"
+   :task (apply cli/-main "build" *command-line-args*)}
+
+  readme:preview
+  {:doc "Print generated README.md to stdout without writing"
+   :task (apply cli/-main "preview" *command-line-args*)}
+
+  validate
+  {:doc "Validate all confs/*.edn against modules/schemas/docs.edn"
+   :task (apply cli/-main "validate" *command-line-args*)}
+
+  test
+  {:doc "Run docs module Babashka unit tests"
+   :task (shell "bb" "-cp" "src:test" "-e"
+                "(require '[clojure.test :as t] '[docs.readme-test]) (let [{:keys [fail error]} (t/run-tests 'docs.readme-test)] (System/exit (if (zero? (+ fail error)) 0 1)))")}}}

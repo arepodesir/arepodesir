@@ -1,0 +1,25 @@
+{:projects
+ [:love-lang :logos-computer :gideon :pianotes],
+ :writings
+ [:cybernetic-compendium :love-metalang-spec :teleological-manifesto],
+ :theme :theme,
+ :skills
+ [:cyber-research
+  :programming
+  :editorial-copy
+  :support-leadership],
+ :experiences
+ [:desirable-solutions :dellemc :randstad :kindred-hospice],
+ :certifications [:security :network :a :project],
+ :education
+ [:western-governors-university
+  :southern-new-hampshire-university
+  :bloom-institute-of-technology],
+ :profiles [:github :linkedin :instagram :devto :upwork],
+ :tag "RESEARCHER",
+ :languages [:spanish :french :haitian-creole :english],
+ :contact :contact,
+ :metadata
+ {:mach 1.0,
+  :profession "Cybersecurity & Information Theory Researcher",
+  :description "Hello, world! I’m an independent researcher and systems architect working at the intersection of cybersecurity, information theory, formal languages, and AI alignment. Through LOVE-LANG (an orthogonal-sigil metalanguage with PEGN grammar validation and entropy analysis), LOGOS-OS, and Gideon, I investigate how formal distinction calculi, Peircean semiotics, and cybernetic feedback loops can make AI systems auditable and human-sovereign. Backed by Applied Mathematics training, CompTIA security credentials, and ongoing WGU Information Assurance studies, I’m seeking research collaborations and R&D roles."}}

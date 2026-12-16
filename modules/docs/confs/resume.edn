@@ -1,0 +1,11 @@
+{:title "📄 RESUMES"
+ :links
+ [{:label "Arepo, Developer"  :format "Web" :url "https://whoisarepo.space/resumes" :icon "🌐" :style :button}
+  {:label "Arepo, Designer"   :format "Web" :url "https://whoisarepo.space/resumes" :icon "🎨" :style :button}
+  {:label "Arepo, Pianist"    :format "Web" :url "https://whoisarepo.space/resumes" :icon "🎹" :style :button}
+  {:label "Arepo, Writer"     :format "Web" :url "https://whoisarepo.space/resumes" :icon "✍️" :style :button}
+  {:label "Arepo, Researcher" :format "Web" :url "https://whoisarepo.space/resumes" :icon "🔬" :style :button}
+  {:label "Arepo, Marketer"   :format "Web" :url "https://whoisarepo.space/resumes" :icon "📣" :style :button}
+  {:label "Arepo, Service"    :format "Web" :url "https://whoisarepo.space/resumes" :icon "🤝" :style :button}
+  {:label "Arepo, Custodian"  :format "Web" :url "https://whoisarepo.space/resumes" :icon "🛠️" :style :button}
+  {:label "Arepo, Tech"       :format "Web" :url "https://whoisarepo.space/resumes" :icon "⚙️" :style :button}]}

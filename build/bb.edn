@@ -1,0 +1,16 @@
+{:tasks
+ {readme:build
+  {:doc "Regenerate root README.md from modules/docs EDN configs"
+   :task (shell {:dir "modules/docs"} "bb" "readme:build")}
+
+  docs:test
+  {:doc "Run modules/docs Babashka tests"
+   :task (shell {:dir "modules/docs"} "bb" "test")}
+
+  resume:build
+  {:doc "Build resumes via modules/meta into assets/pdfs"
+   :task (apply shell {:dir "modules/meta"} "bb" "resume:all:build" *command-line-args*)}
+
+  generate-readme
+  {:doc "Alias for readme:build"
+   :task (shell {:dir "modules/docs"} "bb" "readme:build")}}}

@@ -1,0 +1,11 @@
+{:status {:mood "🚀 Building"
+          :activity "Deep Work Mode"
+          :current-project "arepodesir"}
+ :stats {:contribution-graph-url "https://ghchart.rshah.org/arepodesir"
+         :streak-stats-url "https://github-readme-streak-stats.herokuapp.com/?user=arepodesir&theme=dark"
+         :profile-views-url "https://komarev.com/ghpvc/?username=arepodesir&color=blueviolet"}
+ :badges [{:src "https://img.shields.io/badge/status-available-brightgreen?style=for-the-badge"
+           :alt "Available"
+           :link "https://whoisarepo.space/contact"}
+          {:src "https://img.shields.io/badge/open%20to-collaboration-blue?style=for-the-badge"
+           :alt "Open to Collaboration"}]}

@@ -1,0 +1,26 @@
+{:projects
+ [:logos-computer :dr-kait-whitcomb :love-lang :hope],
+ :theme :theme,
+ :skills
+ [:design-systems
+  :programming
+  :communications
+  :support-leadership],
+ :experiences
+ [:desirable-solutions :dellemc :randstad :kindred-hospice],
+ :certifications [:a :security :project :network],
+ :education
+ [:western-governors-university
+  :bloom-institute-of-technology
+  :grayson-highschool
+  :southern-new-hampshire-university
+  :oglethorpe-univeristy
+  :the-gwinnett-school-of-mathematics-science-technology],
+ :profiles [:github :linkedin :instagram :devto :upwork],
+ :tag "DESIGN",
+ :languages [:spanish :french :haitian-creole :english],
+ :contact :contact,
+ :metadata
+ {:mach 1.0,
+  :profession "Product & Systems Designer",
+  :description "Hello, world! I’m a product and systems designer with over 10 years of experience turning complex technical and human workflows into calm, legible interfaces. From leading UI and spec design at Desirable Solutions to crafting bespoke Astro web experiences and Typst document systems, I bridge visual craft with real implementation in TypeScript, React, CSS, and Clojure. As I pursue my Bachelor’s in Information Assurance & Cybersecurity, I’m eager to join a team where thoughtful design, accessibility, and engineering clarity work hand in hand."}}

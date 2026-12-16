@@ -1,0 +1,20 @@
+{:schema/namespace :docs
+ :schema/version "1.0.0"
+ :docs/readme {:banner :docs/banner
+               :header :docs/header
+               :badges {:optional true :type :docs/badges}
+               :social-status {:optional true :type :docs/social-status}
+               :plugins {:optional true :type :docs/plugins}
+               :activities [:docs/activity]
+               :education {:optional true :type :docs/education}
+               :skills :docs/skills
+               :social-updates {:optional true :type :docs/social-updates}
+               :news {:optional true :type :docs/news}
+               :resume {:optional true :type :docs/resume}
+               :funding {:optional true :type :docs/funding}
+               :faq {:optional true :type :docs/faq}
+               :footer :docs/footer}
+ :docs/banner {:title :string :subtitle :string :url :string :image-path :string}
+ :docs/header {:quote :string :links [{:label :string :url :string}]}
+ :docs/activity {:name :string :kind :string :description :string :link :string :mach :string}
+ :docs/footer {:quote :string :author :string :copyright :string :mach :string :last-updated :string}}

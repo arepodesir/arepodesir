@@ -1,0 +1,42 @@
+{:kyrie-lumiere
+ {:title "Kyrie Eleison (Lumière)"
+  :key "D Minor"
+  :voicing "Piano & SATB"
+  :year "2024"
+  :note "Modal liturgy prelude with gentle ostinato accompaniment."
+  :url "https://pianotes.whoisarepo.space/scores/kyrie-lumiere"}
+ :gloria-haiti
+ {:title "Gloria in Excelsis (Kreyòl)"
+  :key "G Major"
+  :voicing "Piano & Cantor"
+  :year "2024"
+  :note "Syncopated Caribbean-classical praise setting."
+  :url "https://pianotes.whoisarepo.space/scores/gloria-haiti"}
+ :sanctus-nocturne
+ {:title "Sanctus (Nocturne)"
+  :key "F Minor"
+  :voicing "Solo Piano"
+  :year "2025"
+  :note "Contemplative liturgical interlude in 6/8."
+  :url "https://pianotes.whoisarepo.space/scores/sanctus-nocturne"}
+ :agnus-dei-grace
+ {:title "Agnus Dei (Grace)"
+  :key "C Major"
+  :voicing "Piano & Choir"
+  :year "2025"
+  :note "Warm choral hymn arrangement for communion."
+  :url "https://pianotes.whoisarepo.space/scores/agnus-dei-grace"}
+ :magnificat-solemn
+ {:title "Magnificat (Solemn)"
+  :key "E-flat Major"
+  :voicing "Piano & Organ"
+  :year "2025"
+  :note "Vespers canticle with lyrical counterpoint."
+  :url "https://pianotes.whoisarepo.space/scores/magnificat-solemn"}
+ :ave-verum-echo
+ {:title "Ave Verum (Echoes)"
+  :key "A Minor"
+  :voicing "Piano & Soprano"
+  :year "2026"
+  :note "Intimate chamber-liturgy transcription."
+  :url "https://pianotes.whoisarepo.space/scores/ave-verum-echo"}}

@@ -1,0 +1,28 @@
+{:teleological-manifesto
+ {:title "The Teleological Manifesto"
+  :kind "Treatise & Longform Essay"
+  :date "2025"
+  :publication "LOGOS-OS Press"
+  :summary "Foundational treatise on attention sovereignty, cybernetic alignment, and humane software architecture."
+  :url "https://logos.computer/manifesto"}
+ :love-metalang-spec
+ {:title "L.O.V.E.: List-Oriented Virtualized Evaluation"
+  :kind "Technical Monograph & Spec"
+  :date "2024 - 2026"
+  :publication "love-metalang.xyz"
+  :summary "Formal specification of distinction chambers, orthogonal sigils, and spatiotemporal metaprogramming."
+  :url "https://love-metalang.xyz"}
+ :cybernetic-compendium
+ {:title "Cybernetics, Semiotics & Information Theory Compendium"
+  :kind "Research Synthesis"
+  :date "2025 - 2026"
+  :publication "LOGOS-OS Theory"
+  :summary "Comparative synthesis of Shannon, Wiener, Bateson, Peirce, and Haitian systems thinkers on human-AI alignment."
+  :url "https://logos.computer/theory"}
+ :clinical-brand-copy
+ {:title "Dr. Kait Whitcomb — Brand Voice & Clinical Copy"
+  :kind "Commercial Copywriting"
+  :date "2023 - 2024"
+  :publication "drkaitwhitcomb.com"
+  :summary "End-to-end editorial positioning, patient-centered web copy, and conversion architecture for a private psychiatric practice."
+  :url "https://drkaitwhitcomb.com"}}

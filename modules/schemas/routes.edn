@@ -1,0 +1,11 @@
+{:schema/namespace :routes
+ :schema/version "1.0.0"
+ :schema/ref "scripts/utils/schema.clj"
+ :routes/entry {:target :string
+                :sections [:string]}
+ :routes/schema {:architecture {:target :string :sections [:string]}
+                 :license      {:target :string :sections [:string]}
+                 :index        {:target :string :sections [:string]}
+                 :changelog    {:target :string :sections [:string]}
+                 :contributing {:target :string :sections [:string]}
+                 :security     {:target :string :sections [:string]}}}

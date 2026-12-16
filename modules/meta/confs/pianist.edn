@@ -1,0 +1,34 @@
+{:projects
+ [:logos-computer :love-lang :pianotes],
+ :scores
+ [:kyrie-lumiere
+  :gloria-haiti
+  :sanctus-nocturne
+  :agnus-dei-grace
+  :magnificat-solemn
+  :ave-verum-echo],
+ :theme :theme,
+ :skills
+ [:programming
+  :c2b-systems
+  :administration
+  :sales
+  :communications
+  :support-leadership],
+ :experiences
+ [:desirable-solutions :dellemc :randstad :kindred-hospice],
+ :certifications [:a :security :project :network],
+ :education
+ [:western-governors-university
+  :bloom-institute-of-technology
+  :grayson-highschool
+  :southern-new-hampshire-university
+  :oglethorpe-univeristy
+  :the-gwinnett-school-of-mathematics-science-technology],
+ :profiles [:github :linkedin :instagram :devto :upwork],
+ :tag "PIANIST",
+ :languages [:spanish :french :haitian-creole :english],
+ :contact :contact,
+ :metadata {:mach 1.1,
+            :profession "Pianist & Accompanist",
+            :description "Hello, world! I’m a classically and contemporary-trained pianist with over 15 years at the keyboard—bridging solo repertoire, collaborative accompaniment, church/community worship, and live event performance. Alongside my work in software and Cybersecurity, music remains my oldest discipline: listening closely to a room, reading charts and scores fluently, and shaping a calm, memorable atmosphere for listeners and ensembles alike."}}

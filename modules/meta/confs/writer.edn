@@ -1,0 +1,26 @@
+{:projects
+ [:logos-computer :love-lang :dr-kait-whitcomb :hope],
+ :writings
+ [:teleological-manifesto :clinical-brand-copy :cybernetic-compendium :love-metalang-spec],
+ :poems
+ [:phaneron-canticle :quiet-machine :haiti-luminance],
+ :theme :theme,
+ :skills
+ [:editorial-copy
+  :communications
+  :digital-marketing
+  :design-systems],
+ :experiences
+ [:desirable-solutions :dellemc :randstad :kindred-hospice],
+ :certifications [:a :security :project :network],
+ :education
+ [:western-governors-university
+  :bloom-institute-of-technology],
+ :profiles [:github :linkedin :instagram :devto :upwork],
+ :tag "WRITER",
+ :languages [:spanish :french :haitian-creole :english],
+ :contact :contact,
+ :metadata
+ {:mach 1.0,
+  :profession "Writer, Copywriter & Poet",
+  :description "Hello, world! I’m a writer, copywriter, and poet who believes clear language is an act of care. Across technical monographs, brand positioning, clinical web copy, and multilingual verse (English, Haitian Creole, French, and Spanish), I help teams and founders say what they actually mean—without fluff or friction. Whether crafting conversion-focused landing copy, longform essays, or crisp product documentation, I bring editorial rigor, rhythmic precision, and genuine curiosity to every page."}}
