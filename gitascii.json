@@ -26294,9 +26294,10 @@
         "lockAspectRatio": true,
         "transparentBackground": true,
         "backgroundColor": "transparent",
-        "accentColor": "#3fb950",
+        "accentColor": "#ff00ff",
         "secondaryColor": "#39c5cf",
-        "borderColor": "#30363d"
+        "borderColor": "#30363d",
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
@@ -26317,7 +26318,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797693187117_4dnpa",
-    "updatedAt": "2026-12-19T15:13:09.995Z"
+    "revision": "rev_1797693226821_a9tb1",
+    "updatedAt": "2026-12-19T15:13:48.735Z"
   }
 }
