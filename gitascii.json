@@ -26283,7 +26283,7 @@
       "widgetId": "premium-ascii-profile-card",
       "name": "Premium-ascii-profile-card Widget",
       "position": {
-        "x": 0,
+        "x": 8,
         "y": 1094
       },
       "size": {
@@ -26317,7 +26317,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797693155940_71ye8",
-    "updatedAt": "2026-12-19T15:12:38.103Z"
+    "revision": "rev_1797693187117_4dnpa",
+    "updatedAt": "2026-12-19T15:13:09.995Z"
   }
 }
