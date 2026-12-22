@@ -23,6 +23,6 @@
  :languages [:spanish :french :haitian-creole :english],
  :contact :contact,
  :metadata
- {:mach 1.1,
+ {:mach 1.0,
   :profession "IT Support Specialist",
   :description "Hello, world! I’m a versatile IT support professional with over 10 years of experience troubleshooting Windows/Linux/macOS systems and providing software solutions. CompTIA A+ certified through Dell and actively pursuing additional CompTIA certifications, I bring structured troubleshooting, root-cause analysis, and resolution ownership to every incident. I also have a developer background in JavaScript/TypeScript, React, Python, Java, and Go, plus proven project management from concept to deployment. As I pursue my Bachelor’s in Information Assurance & Cybersecurity, I want to contribute my problem-solving skills to a company that values root-cause resolution and continuous IT improvement."}}

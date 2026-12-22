@@ -14,7 +14,7 @@
  {:name "LOVE-LANG",
   :description
   "The List-Oriented Virtualized Evaluator",
-  :summary "A Metalanguage for spatiotemporal metaprogramming.",
+  :summary "A metalanguage for spatiotemporal metaprogramming.",
   :tags ["programming-language" "developer" "programmer"],
   :date "March 2022 - Present",
   :url "https://love-metalang.xyz"},
@@ -24,7 +24,7 @@
         :date "Jan 2022 - Dec  2026",
         :summary
         "A platform for humans to support other humans.",
-        :url "https://hope.whoisarepo.space",
+        :url "https://hope.whoisarepo.tech",
         :tags ["CSR"]} ,
  :kpax
  {:name "KPAX",
@@ -33,7 +33,7 @@
   :date "Jan 2022 - Dec  2026",
   :summary
   "A decentralized social governance platform and forum for political discourse & telemetry.",
-  :url "https://kpax.desirfoundation.help",
+  :url "https://kpax.whoisarepo.tech",
   :tags ["CSR"]},
  :gideon
  {:name "GIDEON"

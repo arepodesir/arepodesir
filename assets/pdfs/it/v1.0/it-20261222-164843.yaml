@@ -49,10 +49,10 @@ theme:
     small: 4.59pt
     tiny: 2.83pt
 build:
-  version: v1.1
-  hash: 818335ec
+  version: v1.0
+  hash: dc18b96b
   template: resume
-  generated-at: '2026-12-16T09:54:40.423798118-05:00'
+  generated-at: '2026-12-22T16:48:43.548650376-05:00'
   status: generated
 skills:
 - visible: true
@@ -304,6 +304,6 @@ contact:
   location: Atlanta, GA
   website: https://whoisarepo.me
 metadata:
-  mach: 1.1
+  mach: 1.0
   profession: IT Support Specialist
   description: Hello, world! I’m a versatile IT support professional with over 10 years of experience troubleshooting Windows/Linux/macOS systems and providing software solutions. CompTIA A+ certified through Dell and actively pursuing additional CompTIA certifications, I bring structured troubleshooting, root-cause analysis, and resolution ownership to every incident. I also have a developer background in JavaScript/TypeScript, React, Python, Java, and Go, plus proven project management from concept to deployment. As I pursue my Bachelor’s in Information Assurance & Cybersecurity, I want to contribute my problem-solving skills to a company that values root-cause resolution and continuous IT improvement.
