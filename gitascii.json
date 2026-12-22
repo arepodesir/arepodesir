@@ -568,8 +568,8 @@
       "widgetId": "premium-ascii-insights",
       "name": "Premium-ascii-insights Widget",
       "position": {
-        "x": 400,
-        "y": 2110
+        "x": 396,
+        "y": 2160
       },
       "size": {
         "width": 400,
@@ -724,7 +724,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797979316941_21tph",
-    "updatedAt": "2026-12-22T22:42:01.280Z"
+    "revision": "rev_1797979501082_p42vh",
+    "updatedAt": "2026-12-22T22:45:03.658Z"
   }
 }
