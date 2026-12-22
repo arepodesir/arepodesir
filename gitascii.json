@@ -1,0 +1,669 @@
+{
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1797692648414_0"
+    },
+    {
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 296,
+        "y": 106
+      },
+      "size": {
+        "width": 504,
+        "height": 280
+      },
+      "config": {
+        "showTwitter": false,
+        "accentColor": "#bd93f9"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1797692648414_2"
+    },
+    {
+      "widgetId": "languages",
+      "name": "Languages Widget",
+      "position": {
+        "x": 0,
+        "y": 402
+      },
+      "size": {
+        "width": 536,
+        "height": 160
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1797692648414_3"
+    },
+    {
+      "widgetId": "footer",
+      "name": "Footer Widget",
+      "position": {
+        "x": 0,
+        "y": 578
+      },
+      "size": {
+        "width": 800,
+        "height": 50
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1797692648414_4"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 544,
+        "y": 402
+      },
+      "size": {
+        "width": 240,
+        "height": 160
+      },
+      "config": {
+        "selectedTechs": [
+          "js",
+          "ts",
+          "html",
+          "css",
+          "py",
+          "rust",
+          "go",
+          "cpp"
+        ],
+        "theme": "dark",
+        "perLine": 4
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1797692648414_5"
+    },
+    {
+      "instanceId": "widget_69f1f6da-6f46-43b8-8501-ec016c2785e6",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 52,
+        "y": 628
+      },
+      "size": {
+        "width": 196,
+        "height": 312
+      },
+      "config": {
+        "searchQuery": "Mewtwo",
+        "searchCards": [
+          {
+            "id": "basep-3",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/base/basep/3/low.png"
+          },
+          {
+            "id": "dp5-9",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/dp/dp5/9/low.png"
+          },
+          {
+            "id": "ru1-9",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/pl/ru1/9/low.png"
+          },
+          {
+            "id": "base4-10",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/base/base4/10/low.png"
+          },
+          {
+            "id": "P-A-010",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/tcgp/P-A/010/low.png"
+          },
+          {
+            "id": "base1-10",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/base/base1/10/low.png"
+          },
+          {
+            "id": "dp6-11",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/dp/dp6/11/low.png"
+          },
+          {
+            "id": "basep-12",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/base/basep/12/low.png"
+          },
+          {
+            "id": "ex11-12",
+            "name": "Mewtwo δ",
+            "image": "https://assets.tcgdex.net/en/ex/ex11/12/low.png"
+          },
+          {
+            "id": "det1-12",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/sm/det1/12/low.png"
+          },
+          {
+            "id": "basep-14",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/base/basep/14/low.png"
+          },
+          {
+            "id": "gym2-14",
+            "name": "Rocket's Mewtwo",
+            "image": "https://assets.tcgdex.net/en/gym/gym2/14/low.png"
+          },
+          {
+            "id": "ecard1-20",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard1/20/low.png"
+          },
+          {
+            "id": "ex13-24",
+            "name": "Mewtwo δ",
+            "image": "https://assets.tcgdex.net/en/ex/ex13/24/low.png"
+          },
+          {
+            "id": "lc-29",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/lc/lc/29/low.png"
+          },
+          {
+            "id": "swsh10.5-030",
+            "name": "Mewtwo V",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/030/low.png"
+          },
+          {
+            "id": "swsh10.5-031",
+            "name": "Mewtwo VSTAR",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/031/low.png"
+          },
+          {
+            "id": "sm115-31",
+            "name": "Mewtwo GX",
+            "image": "https://assets.tcgdex.net/en/sm/sm115/31/low.png"
+          },
+          {
+            "id": "P-A-050",
+            "name": "Mewtwo ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/P-A/050/low.png"
+          },
+          {
+            "id": "xy12-51",
+            "name": "Mewtwo",
+            "image": "https://assets.tcgdex.net/en/xy/xy12/51/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/base/base4/10/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/base/base4/10/low.png"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_5b1a34e6-4c0d-4e32-808e-112a1548e601",
+      "widgetId": "premium-ascii-profile-card",
+      "name": "Premium-ascii-profile-card Widget",
+      "position": {
+        "x": 20,
+        "y": 1144
+      },
+      "size": {
+        "width": 776,
+        "height": 776
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#ff00ff",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d",
+        "hideBorder": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    },
+    {
+      "instanceId": "widget_66d68b3b-3d53-4f07-bb19-1c4e8ec788fc",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 288,
+        "y": 660
+      },
+      "size": {
+        "width": 200,
+        "height": 264
+      },
+      "config": {
+        "searchQuery": "Lucario",
+        "searchCards": [
+          {
+            "id": "pop8-2",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/pop/pop8/2/low.png"
+          },
+          {
+            "id": "pop6-2",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/pop/pop6/2/low.png"
+          },
+          {
+            "id": "dp1-6",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/dp/dp1/6/low.png"
+          },
+          {
+            "id": "pl2-8",
+            "name": "Lucario GL",
+            "image": "https://assets.tcgdex.net/en/pl/pl2/8/low.png"
+          },
+          {
+            "id": "ru1-12",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/pl/ru1/12/low.png"
+          },
+          {
+            "id": "col1-14",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/col/col1/14/low.png"
+          },
+          {
+            "id": "svp-017",
+            "name": "Lucario ex",
+            "image": "https://assets.tcgdex.net/en/sv/svp/017/low.png"
+          },
+          {
+            "id": "hgss2-19",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/hgss/hgss2/19/low.png"
+          },
+          {
+            "id": "swsh3.5-27",
+            "name": "Lucario V",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh3.5/27/low.png"
+          },
+          {
+            "id": "pl3-31",
+            "name": "Lucario C",
+            "image": "https://assets.tcgdex.net/en/pl/pl3/31/low.png"
+          },
+          {
+            "id": "A2b-043",
+            "name": "Lucario ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/A2b/043/low.png"
+          },
+          {
+            "id": "xy10-47",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/xy/xy10/47/low.png"
+          },
+          {
+            "id": "sv08.5-051",
+            "name": "Lucario ex",
+            "image": "https://assets.tcgdex.net/en/sv/sv08.5/051/low.png"
+          },
+          {
+            "id": "pl1-53",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/pl/pl1/53/low.png"
+          },
+          {
+            "id": "xy3-54",
+            "name": "Lucario EX",
+            "image": "https://assets.tcgdex.net/en/xy/xy3/54/low.png"
+          },
+          {
+            "id": "xy3-55",
+            "name": "M Lucario EX",
+            "image": "https://assets.tcgdex.net/en/xy/xy3/55/low.png"
+          },
+          {
+            "id": "xy3-55a",
+            "name": "M Lucario EX",
+            "image": "https://assets.tcgdex.net/en/xy/xy3/55a/low.png"
+          },
+          {
+            "id": "dp6-61",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/dp/dp6/61/low.png"
+          },
+          {
+            "id": "xy10-63",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/xy/xy10/63/low.png"
+          },
+          {
+            "id": "bw4-64",
+            "name": "Lucario",
+            "image": "https://assets.tcgdex.net/en/bw/bw4/64/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/pop/pop6/2/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/pop/pop6/2/low.png"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    },
+    {
+      "instanceId": "widget_0bbc0219-ec00-40d7-9f31-6673a7908105",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 536,
+        "y": 652
+      },
+      "size": {
+        "width": 200,
+        "height": 264
+      },
+      "config": {
+        "searchQuery": "Eevee",
+        "searchCards": [
+          {
+            "id": "fut2020-2",
+            "name": "Eevee on the Ball",
+            "image": "https://assets.tcgdex.net/en/swsh/fut2020/2/low.png"
+          },
+          {
+            "id": "basep-11",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/base/basep/11/low.png"
+          },
+          {
+            "id": "pop3-13",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/pop/pop3/13/low.png"
+          },
+          {
+            "id": "P-A-030",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/tcgp/P-A/030/low.png"
+          },
+          {
+            "id": "neo2-38",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/neo/neo2/38/low.png"
+          },
+          {
+            "id": "svp-043",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/sv/svp/043/low.png"
+          },
+          {
+            "id": "hgss3-47",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/hgss/hgss3/47/low.png"
+          },
+          {
+            "id": "sm115-48",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/sm/sm115/48/low.png"
+          },
+          {
+            "id": "hgss3-48",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/hgss/hgss3/48/low.png"
+          },
+          {
+            "id": "sm115-49",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/sm/sm115/49/low.png"
+          },
+          {
+            "id": "sv06.5-050",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/sv/sv06.5/050/low.png"
+          },
+          {
+            "id": "base2-51",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/base/base2/51/low.png"
+          },
+          {
+            "id": "gym2-51",
+            "name": "Lt. Surge's Eevee",
+            "image": "https://assets.tcgdex.net/en/gym/gym2/51/low.png"
+          },
+          {
+            "id": "swsh4.5-52",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh4.5/52/low.png"
+          },
+          {
+            "id": "swsh10.5-054",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/054/low.png"
+          },
+          {
+            "id": "ecard3-54",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard3/54/low.png"
+          },
+          {
+            "id": "base5-55",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/base/base5/55/low.png"
+          },
+          {
+            "id": "A3b-055",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/tcgp/A3b/055/low.png"
+          },
+          {
+            "id": "ex10-55",
+            "name": "Eevee",
+            "image": "https://assets.tcgdex.net/en/ex/ex10/55/low.png"
+          },
+          {
+            "id": "A3b-056",
+            "name": "Eevee ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/A3b/056/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/base/basep/11/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/base/basep/11/low.png"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
+    },
+    {
+      "instanceId": "widget_31d3ea9e-7b92-458c-98d3-cd9fea792587",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 216,
+        "y": 0
+      },
+      "size": {
+        "width": 472,
+        "height": 74
+      },
+      "config": {
+        "customText": "Forging a better phaneron...",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          "████████  ▄████▄  ███████▄  ▄████▄  ████████ ██    ██  ▄████▄        ▄████▄       ███████▄ ████████ ████████ ████████ ████████ ███████▄      ███████▄ ██    ██  ▄████▄  ██    ██ ████████ ███████▄  ▄████▄  ██    ██               ",
+          "██       ██    ██ ██    ██ ██    ▀▀    ██    ███   ██ ██    ▀▀      ██    ██      ██    ██ ██          ██       ██    ██       ██    ██      ██    ██ ██    ██ ██    ██ ███   ██ ██       ██    ██ ██    ██ ███   ██               ",
+          "██████   ██    ██ ███████▀ ██  ████    ██    ██▀█  ██ ██  ████      ████████      ███████▀ ██████      ██       ██    ██████   ███████▀      ███████▀ ████████ ████████ ██▀█  ██ ██████   ███████▀ ██    ██ ██▀█  ██               ",
+          "██       ██    ██ ██  ▀██▄ ██    ██    ██    ██ ▀█ ██ ██    ██      ██    ██      ██    ██ ██          ██       ██    ██       ██  ▀██▄      ██       ██    ██ ██    ██ ██ ▀█ ██ ██       ██  ▀██▄ ██    ██ ██ ▀█ ██               ",
+          "██        ▀████▀  ██    ██  ▀████▀  ████████ ██   ███  ▀████▀       ██    ██      ███████▀ ████████    ██       ██    ████████ ██    ██      ██       ██    ██ ██    ██ ██   ███ ████████ ██    ██  ▀████▀  ██   ███  ██   ██   ██ "
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    },
+    {
+      "instanceId": "widget_a9f72a00-ba5d-42d5-b868-8af631cc13bf",
+      "widgetId": "avatar",
+      "name": "Avatar Widget",
+      "position": {
+        "x": 24,
+        "y": 114
+      },
+      "size": {
+        "width": 264,
+        "height": 264
+      },
+      "config": {
+        "lockAspectRatio": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    },
+    {
+      "instanceId": "widget_f0df0f78-8dc5-48a3-ae9a-23577d52936e",
+      "widgetId": "premium-ascii-insights",
+      "name": "Premium-ascii-insights Widget",
+      "position": {
+        "x": 400,
+        "y": 2110
+      },
+      "size": {
+        "width": 400,
+        "height": 280
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#bd93f9",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
+    },
+    {
+      "instanceId": "widget_b45e917a-7522-4c67-9d68-289271dce79f",
+      "widgetId": "premium-ascii-dna",
+      "name": "Premium-ascii-dna Widget",
+      "position": {
+        "x": 0,
+        "y": 2160
+      },
+      "size": {
+        "width": 400,
+        "height": 230
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#ff00ff",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 13
+    },
+    {
+      "instanceId": "widget_afed9efb-9a09-402c-b948-770b2c7e6f14",
+      "widgetId": "asciiprofile-heatmap",
+      "name": "Asciiprofile-heatmap Widget",
+      "position": {
+        "x": 32,
+        "y": 1904
+      },
+      "size": {
+        "width": 740,
+        "height": 232
+      },
+      "config": {
+        "accentColor": "#ff00ff",
+        "hideBorder": true,
+        "hideDecorations": true,
+        "showTitle": true,
+        "paletteIndex": 1,
+        "palette": [
+          "#161b22",
+          "#301934",
+          "#5e2f62",
+          "#8c4f91",
+          "#ba71c0",
+          "#e894ef"
+        ],
+        "textColor": "#ffffff",
+        "borderColor": "#060606"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 14
+    },
+    {
+      "instanceId": "widget_fcc1f2c9-1343-4aa3-996d-c16e7219ef1c",
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 20,
+        "y": 964
+      },
+      "size": {
+        "width": 752,
+        "height": 192
+      },
+      "config": {
+        "aboutTag": "LOGOS",
+        "titleLine1": "LOGIONTIC GROWTH & OBSERVATION SYNTHOME",
+        "titleLine2": "an Operating System.",
+        "terminalText": "> curl joinlogos.club",
+        "staticMode": false,
+        "hideDecorations": true,
+        "hideBorder": true,
+        "accentColor": "#ff00ff"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 15
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#bd93f9",
+    "borderColor": "#252525",
+    "fontFamily": "Fira Code",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native",
+    "transparentBackground": true
+  },
+  "templateId": "terminal"
+}
