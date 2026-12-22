@@ -1,6 +1,0 @@
-{:title "📰 READING LIST"
- :items
- [{:title "The Future of Effect-TS" :source "Effect Blog" :link "https://effect.website/blog" :icon "⚡"}
-  {:title "Building Better CLIs with Bun" :source "Bun Blog" :link "https://bun.sh/blog" :icon "🥟"}
-  {:title "Rust for Systems Programming" :source "Rust Blog" :link "https://blog.rust-lang.org" :icon "🦀"}
-  {:title "Functional Programming Patterns" :source "FP Complete" :link "https://www.fpcomplete.com/blog" :icon "λ"}]}
