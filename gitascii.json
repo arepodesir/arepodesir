@@ -12,7 +12,9 @@
         "width": 800,
         "height": 90
       },
-      "config": {},
+      "config": {
+        "customTitle": ""
+      },
       "locked": false,
       "visible": true,
       "zIndex": 1,
@@ -30,8 +32,23 @@
         "height": 280
       },
       "config": {
-        "showTwitter": false,
-        "accentColor": "#bd93f9"
+        "showTwitter": true,
+        "accentColor": "#bd93f9",
+        "headerColor": "#bd93f9",
+        "labelColor": "#ff79c6",
+        "dotColor": "#6272a4",
+        "valueColor": "#f8f8f2",
+        "statsValColor": "#8be9fd",
+        "dividerColor": "#44475a",
+        "showFollowing": true,
+        "showStatus": true,
+        "showPronouns": true,
+        "showAchievements": true,
+        "showTimezone": true,
+        "showJoined": true,
+        "showHighlights": true,
+        "hideBorder": true,
+        "showTitle": false
       },
       "locked": false,
       "visible": true,
@@ -647,11 +664,49 @@
         "staticMode": false,
         "hideDecorations": true,
         "hideBorder": true,
-        "accentColor": "#ff00ff"
+        "accentColor": "#ff00ff",
+        "card1Icon": "LOVE",
+        "card2Icon": "OIG",
+        "card2Text": "Open Intelligence Group",
+        "card1Text": "a Metalanguage.",
+        "card1GifUrl": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2VlYXc2YjlpYTZqdWJqcWJ0ZzIxcjIydGZ6NGI1eXJtaGVxYW1oOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/H0XU4xvIlaDDO/giphy.gif",
+        "leftGifUrl": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmE1eG96dmE3MG1meWt0emZqZTJneDgzaGZ0MWJ4aWQzbjIyYzg3bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/U5OgQSxhzjR1t4McGc/giphy.gif",
+        "card2GifUrl": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdndlOHRva2oxNWlsdzFtMHM3ajFmZHIyeHB1YjlwZWpxYzF5ZndsbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ern2BT1e1TKrM7Nves/giphy.gif"
       },
       "locked": false,
       "visible": true,
       "zIndex": 15
+    },
+    {
+      "instanceId": "widget_17e0458d-b743-48e5-bbba-5f1821cbec73",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 668,
+        "y": 42
+      },
+      "size": {
+        "width": 128,
+        "height": 40
+      },
+      "config": {
+        "customText": "she + her",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          " ▄█████  ██    ██ ████████                  ██    ██ ████████ ███████▄",
+          "██       ██    ██ ██              ██        ██    ██ ██       ██    ██",
+          " ▀████▄  ████████ ██████        ██████      ████████ ██████   ███████▀",
+          "      ██ ██    ██ ██              ██        ██    ██ ██       ██  ▀██▄",
+          "██████▀  ██    ██ ████████                  ██    ██ ████████ ██    ██"
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 16
     }
   ],
   "globalStyles": {
@@ -669,7 +724,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797978120935_xkvcb",
-    "updatedAt": "2026-12-22T22:22:05.026Z"
+    "revision": "rev_1797979316941_21tph",
+    "updatedAt": "2026-12-22T22:42:01.280Z"
   }
 }
