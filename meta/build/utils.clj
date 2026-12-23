@@ -91,16 +91,8 @@
 (defn conf-version [resolved]
   (str "v" (get-in resolved [:metadata :mach] "1.0")))
 
-(defn sha256-short [s]
-  (let [digest (.digest (java.security.MessageDigest/getInstance "SHA-256") (.getBytes s "UTF-8"))]
-    (subs (apply str (map #(format "%02x" %) digest)) 0 8)))
-
 (defn dist-conf-dir [conf-name version]
   (str dist-dir "/" conf-name "/" version))
-
-(defn now-stamp []
-  (.format (java.time.LocalDateTime/now)
-           (java.time.format.DateTimeFormatter/ofPattern "yyyyMMdd-HHmmss")))
 
 (defn template-entry [template-name]
   (str templates-dir "/" (or template-name "resume") "/index.typ"))

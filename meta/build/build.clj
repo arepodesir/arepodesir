@@ -6,10 +6,9 @@
             [utils :as u]))
 
 (defn prepare-context
-  ([conf-name] (prepare-context conf-name (u/now-stamp) "resume" nil))
-  ([conf-name ts] (prepare-context conf-name ts "resume" nil))
-  ([conf-name ts template] (prepare-context conf-name ts template nil))
-  ([conf-name ts template data-modules]
+  ([conf-name] (prepare-context conf-name "resume" nil))
+  ([conf-name template] (prepare-context conf-name template nil))
+  ([conf-name template data-modules]
    (let [modules (or data-modules (u/load-data-modules))
          conf-path (str u/confs-dir "/" conf-name ".edn")
          _ (when-not (fs/exists? conf-path)
@@ -17,27 +16,21 @@
          conf (u/load-edn conf-path)
          resolved (u/resolve-refs conf modules)
          version (u/conf-version resolved)
-         data-hash (u/sha256-short (pr-str resolved))
          out-dir (u/dist-conf-dir conf-name version)
-         yaml-path (str out-dir "/" conf-name "-" ts ".yaml")]
+         yaml-path (str out-dir "/" conf-name ".yaml")]
      (t/make-conf-context
       {:conf-name conf-name
        :template (or template "resume")
-       :ts ts
        :version version
-       :data-hash data-hash
        :resolved resolved
        :out-dir out-dir
        :yaml-path yaml-path}))))
 
 (defn build-yaml!
-  "Builds YAML data file from a ConfContext."
-  [{:keys [conf-name template version data-hash resolved out-dir yaml-path]}]
-  (let [generated-at (str (java.time.OffsetDateTime/now))
-        enriched (assoc resolved :build {:version version
-                                         :hash data-hash
+  "Builds YAML data file from a ConfContext (overwrites existing file)."
+  [{:keys [conf-name template version resolved out-dir yaml-path]}]
+  (let [enriched (assoc resolved :build {:version version
                                          :template (or template "resume")
-                                         :generated-at generated-at
                                          :status "generated"})]
     (fs/create-dirs out-dir)
     (spit yaml-path (yaml/generate-string enriched :dumper-options {:flow-style :block}))
@@ -45,8 +38,6 @@
      {:conf conf-name
       :template template
       :version version
-      :hash data-hash
-      :generated-at generated-at
       :status "generated"
       :output yaml-path})))
 
@@ -56,19 +47,19 @@
   ctx)
 
 (defn build-pdf!
-  "Compiles Typst PDF from a ConfContext."
-  [{:keys [conf-name ts template out-dir yaml-path] :as ctx}]
+  "Compiles Typst PDF from a ConfContext (overwrites existing file)."
+  [{:keys [conf-name template out-dir yaml-path] :as ctx}]
   (ensure-yaml! ctx)
-  (let [pdf-path (str out-dir "/" conf-name "-" ts ".pdf")]
+  (let [pdf-path (str out-dir "/" conf-name ".pdf")]
     (fs/create-dirs out-dir)
     (u/run-typst! {:yaml-path yaml-path :template template :out-path pdf-path :extra-args []})
     pdf-path))
 
 (defn build-img!
-  "Renders PNG images from a ConfContext."
-  [{:keys [conf-name ts template out-dir yaml-path] :as ctx}]
+  "Renders PNG images from a ConfContext (overwrites existing files)."
+  [{:keys [conf-name template out-dir yaml-path] :as ctx}]
   (ensure-yaml! ctx)
-  (let [img-pattern (str out-dir "/" conf-name "-" ts "-{p}.png")]
+  (let [img-pattern (str out-dir "/" conf-name "-{p}.png")]
     (fs/create-dirs out-dir)
     (u/run-typst! {:yaml-path yaml-path
                    :template template
@@ -77,10 +68,10 @@
     out-dir))
 
 (defn build-html!
-  "Exports HTML from a ConfContext."
-  [{:keys [conf-name ts template out-dir yaml-path] :as ctx}]
+  "Exports HTML from a ConfContext (overwrites existing file)."
+  [{:keys [conf-name template out-dir yaml-path] :as ctx}]
   (ensure-yaml! ctx)
-  (let [html-path (str out-dir "/" conf-name "-" ts ".html")]
+  (let [html-path (str out-dir "/" conf-name ".html")]
     (fs/create-dirs out-dir)
     (u/run-typst! {:yaml-path yaml-path
                    :template template
@@ -98,11 +89,11 @@
 
 (defn build-resume!
   "Runs the requested pipeline steps for a single conf and returns a result map."
-  [{:keys [conf-name ts template steps data-modules on-step]
-    :or {ts (u/now-stamp) template "resume" steps all-steps}}]
+  [{:keys [conf-name template steps data-modules on-step]
+    :or {template "resume" steps all-steps}}]
   (let [t0 (System/currentTimeMillis)]
     (try
-      (let [ctx (prepare-context conf-name ts template data-modules)
+      (let [ctx (prepare-context conf-name template data-modules)
             step-results
             (reduce
              (fn [acc step]
@@ -136,6 +127,23 @@
                 failed?                     (u/color "31" (str (name s) " ✗"))
                 :else                       (u/color "90" (str (name s) " ·"))))))
 
+(defn clean-dist!
+  "Removes all files and subdirectories inside dir (defaults to u/dist-dir)."
+  ([] (clean-dist! u/dist-dir))
+  ([dir]
+   (if (fs/exists? dir)
+     (let [entries (vec (fs/list-dir dir))
+           n (count entries)]
+       (doseq [entry entries]
+         (fs/delete-tree entry))
+       (println (u/color "1;33" (format "✓ Cleared %d entr%s from %s"
+                                        n (if (= n 1) "y" "ies") dir)))
+       {:dir dir :removed n})
+     (do
+       (fs/create-dirs dir)
+       (println (u/color "90" (format "Nothing to clean (%s)" dir)))
+       {:dir dir :removed 0}))))
+
 (defn batch-build!
   "Batch builds one or more confs with clean CLI progress output."
   ([confs] (batch-build! confs all-steps "resume"))
@@ -143,7 +151,6 @@
   ([confs steps template]
    (let [confs (vec confs)
          total (count confs)
-         ts (u/now-stamp)
          t0 (System/currentTimeMillis)
          data-modules (u/load-data-modules)
          max-name (apply max 10 (map count confs))
@@ -156,7 +163,6 @@
               (let [n (inc idx)
                     done-steps (atom #{})
                     res (build-resume! {:conf-name conf-name
-                                        :ts ts
                                         :template template
                                         :steps steps
                                         :data-modules data-modules
@@ -199,28 +205,24 @@
 
 ;; Backwards-compatible single-conf entrypoints
 (defn yaml:data:build
-  ([conf-name] (yaml:data:build conf-name (u/now-stamp) "resume"))
-  ([conf-name ts] (yaml:data:build conf-name ts "resume"))
-  ([conf-name ts template]
-   (build-yaml! (prepare-context conf-name ts template))))
+  ([conf-name] (yaml:data:build conf-name "resume"))
+  ([conf-name template]
+   (build-yaml! (prepare-context conf-name template))))
 
 (defn typst:pdf:compile
-  ([conf-name] (typst:pdf:compile conf-name (u/now-stamp) "resume"))
-  ([conf-name ts] (typst:pdf:compile conf-name ts "resume"))
-  ([conf-name ts template]
-   (build-pdf! (prepare-context conf-name ts template))))
+  ([conf-name] (typst:pdf:compile conf-name "resume"))
+  ([conf-name template]
+   (build-pdf! (prepare-context conf-name template))))
 
 (defn typst:img:render
-  ([conf-name] (typst:img:render conf-name (u/now-stamp) "resume"))
-  ([conf-name ts] (typst:img:render conf-name ts "resume"))
-  ([conf-name ts template]
-   (build-img! (prepare-context conf-name ts template))))
+  ([conf-name] (typst:img:render conf-name "resume"))
+  ([conf-name template]
+   (build-img! (prepare-context conf-name template))))
 
 (defn typst:html:export
-  ([conf-name] (typst:html:export conf-name (u/now-stamp) "resume"))
-  ([conf-name ts] (typst:html:export conf-name ts "resume"))
-  ([conf-name ts template]
-   (build-html! (prepare-context conf-name ts template))))
+  ([conf-name] (typst:html:export conf-name "resume"))
+  ([conf-name template]
+   (build-html! (prepare-context conf-name template))))
 
 (defn resume:all:build
   ([conf-name] (resume:all:build conf-name "resume"))

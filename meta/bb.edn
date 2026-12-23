@@ -23,6 +23,14 @@
   {:doc "Export HTML for all or specified confs"
    :task (apply cmd/html *command-line-args*)}
 
+  clean
+  {:doc "Clear all generated files from assets/pdfs"
+   :task (apply cmd/clean *command-line-args*)}
+
+  rebuild
+  {:doc "Clean assets/pdfs and batch build resumes"
+   :task (apply cmd/rebuild *command-line-args*)}
+
   list
   {:doc "List available resume configs"
    :task (apply cmd/list-confs *command-line-args*)}

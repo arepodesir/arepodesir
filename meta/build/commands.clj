@@ -44,6 +44,17 @@
   [& args]
   (run-batch! [:yaml :html] args))
 
+(defcommand clean
+  "Clear all generated files from assets/pdfs"
+  [& _]
+  (b/clean-dist!))
+
+(defcommand rebuild
+  "Clean assets/pdfs and batch build resumes"
+  [& args]
+  (b/clean-dist!)
+  (run-batch! b/all-steps args))
+
 (defcommand list-confs
   "List all available resume configs"
   [& _]

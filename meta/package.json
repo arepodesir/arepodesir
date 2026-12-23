@@ -10,6 +10,8 @@
     "pdf": "bb pdf",
     "img": "bb img",
     "html": "bb html",
+    "clean": "bb clean",
+    "rebuild": "bb rebuild",
     "list": "bb list",
     "test": "bb test",
     "yaml:data:build": "bb yaml",
