@@ -2,40 +2,59 @@
   (:require [build :as b]
             [utils :as u :refer [defcommand]]))
 
-(defn- resolve-confs [args]
-  (let [raw (if (seq args) args ["developer"])]
-    (mapcat (fn [a]
-              (if (= a "all")
-                (u/list-conf-names)
-                [(u/normalize-conf-name a)]))
-            raw)))
+(defn resolve-confs
+  "Resolves CLI conf arguments. Defaults to all confs when empty or 'all' is passed."
+  [args]
+  (let [raw (if (seq args) args ["all"])]
+    (->> raw
+         (mapcat (fn [a]
+                   (if (= a "all")
+                     (u/list-conf-names)
+                     [(u/normalize-conf-name a)])))
+         distinct
+         vec)))
 
-(defcommand yaml:data:build
-  "Build YAML data for one or more confs (default: developer)"
-  [& args]
-  (doseq [c (resolve-confs args)]
-    (b/yaml:data:build c (u/now-stamp) "resume")))
+(defn- run-batch! [steps args]
+  (let [{:keys [err-count]} (b/batch-build! (resolve-confs args) steps "resume")]
+    (when (pos? err-count)
+      (System/exit 1))))
 
-(defcommand typst:pdf:compile
-  "Compile Typst PDF for one or more confs (default: developer)"
+(defcommand build
+  "Build full resume pipeline (yaml -> pdf -> img -> html) for all or specified confs"
   [& args]
-  (doseq [c (resolve-confs args)]
-    (b/typst:pdf:compile c (u/now-stamp) "resume")))
+  (run-batch! b/all-steps args))
 
-(defcommand typst:img:render
-  "Render PNG images from compiled Typst for one or more confs (default: developer)"
+(defcommand yaml
+  "Build YAML data for all or specified confs"
   [& args]
-  (doseq [c (resolve-confs args)]
-    (b/typst:img:render c (u/now-stamp) "resume")))
+  (run-batch! [:yaml] args))
 
-(defcommand typst:html:export
-  "Export HTML from compiled Typst for one or more confs (default: developer)"
+(defcommand pdf
+  "Compile Typst PDF for all or specified confs"
   [& args]
-  (doseq [c (resolve-confs args)]
-    (b/typst:html:export c (u/now-stamp) "resume")))
+  (run-batch! [:yaml :pdf] args))
 
-(defcommand resume:all:build
-  "Run full pipeline (yaml -> pdf -> img -> html) for one or more confs or 'all' (default: developer)"
+(defcommand img
+  "Render PNG images for all or specified confs"
   [& args]
-  (doseq [c (resolve-confs args)]
-    (b/resume:all:build c "resume")))
+  (run-batch! [:yaml :img] args))
+
+(defcommand html
+  "Export HTML for all or specified confs"
+  [& args]
+  (run-batch! [:yaml :html] args))
+
+(defcommand list-confs
+  "List all available resume configs"
+  [& _]
+  (let [confs (u/list-conf-names)]
+    (println (format "Available resume configs (%d):" (count confs)))
+    (doseq [c confs]
+      (println " -" c))))
+
+;; Legacy command aliases
+(def yaml:data:build yaml)
+(def typst:pdf:compile pdf)
+(def typst:img:render img)
+(def typst:html:export html)
+(def resume:all:build build)

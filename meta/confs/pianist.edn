@@ -29,6 +29,6 @@
  :tag "PIANIST",
  :languages [:spanish :french :haitian-creole :english],
  :contact :contact,
- :metadata {:mach 1.1,
-            :profession "Pianist & Accompanist",
+ :metadata {:mach 1.0,
+            :profession "Pianist",
             :description "Hello, world! I’m a classically and contemporary-trained pianist with over 15 years at the keyboard—bridging solo repertoire, collaborative accompaniment, church/community worship, and live event performance. Alongside my work in software and Cybersecurity, music remains my oldest discipline: listening closely to a room, reading charts and scores fluently, and shaping a calm, memorable atmosphere for listeners and ensembles alike."}}

@@ -5,8 +5,12 @@
             [clojure.string :as str]
             [clojure.walk :as walk]))
 
-(def root-dir "/home/arepo/Documents/SOFTWARE/AREPODESIR/arepodesir/modules/meta")
-(def repo-root "/home/arepo/Documents/SOFTWARE/AREPODESIR/arepodesir")
+(def root-dir
+  (str (fs/canonicalize (fs/parent (fs/parent *file*)))))
+
+(def repo-root
+  (str (fs/canonicalize (fs/parent root-dir))))
+
 (def confs-dir (str root-dir "/confs"))
 (def data-dir (str root-dir "/data"))
 (def dist-dir (str repo-root "/assets/pdfs"))
@@ -102,12 +106,46 @@
   (str templates-dir "/" (or template-name "resume") "/index.typ"))
 
 (defn run-typst!
-  "Executes typst compile with repo-root and data input flags."
+  "Executes typst compile quietly, throwing ex-info with stderr on failure."
   [{:keys [yaml-path template out-path extra-args]}]
   (let [rel-yaml (str/replace yaml-path (str repo-root "/") "")
         args (concat ["typst" "compile" "--root" repo-root]
                      extra-args
                      ["--input" (str "data=" rel-yaml)
                       (template-entry template)
-                      out-path])]
-    (apply proc/shell {:dir repo-root} args)))
+                      out-path])
+        res (apply proc/sh {:dir repo-root} args)]
+    (when-not (zero? (:exit res))
+      (throw (ex-info (str "typst compile failed: " (str/trim (or (:err res) "")))
+                      {:exit (:exit res)
+                       :out (:out res)
+                       :err (:err res)
+                       :out-path out-path})))
+    res))
+
+;; --- CLI Progress & Formatting Helpers ---
+
+(def ^:private ansi-enabled?
+  (boolean (and (nil? (System/getenv "NO_COLOR"))
+                (some? (System/console)))))
+
+(defn color [code s]
+  (if ansi-enabled?
+    (str "\u001b[" code "m" s "\u001b[0m")
+    (str s)))
+
+(defn progress-bar
+  "Renders an ASCII/Unicode progress bar of given width."
+  [current total width]
+  (let [ratio (if (pos? total) (min 1.0 (/ (double current) (double total))) 1.0)
+        filled (int (Math/round (* ratio width)))
+        empty (- width filled)]
+    (str (apply str (repeat filled "█"))
+         (apply str (repeat empty "░")))))
+
+(defn format-duration
+  "Formats milliseconds into a compact human-readable duration."
+  [ms]
+  (if (< ms 1000)
+    (format "%dms" (long ms))
+    (format "%.1fs" (/ (double ms) 1000.0))))

@@ -1,23 +1,42 @@
-{:paths ["build"]
+{:paths ["build" "test"]
  :tasks
  {:requires ([commands :as cmd])
 
-  yaml:data:build
-  {:doc "Build YAML data for a conf (default: developer)"
-   :task (apply cmd/yaml:data:build *command-line-args*)}
+  ;; Primary alias system
+  build
+  {:doc "Batch build resumes (yaml -> pdf -> img -> html) for all or specified confs"
+   :task (apply cmd/build *command-line-args*)}
 
-  typst:pdf:compile
-  {:doc "Compile Typst PDF for a conf (default: developer)"
-   :task (apply cmd/typst:pdf:compile *command-line-args*)}
+  yaml
+  {:doc "Build YAML data for all or specified confs"
+   :task (apply cmd/yaml *command-line-args*)}
 
-  typst:img:render
-  {:doc "Render PNG images from compiled Typst for a conf (default: developer)"
-   :task (apply cmd/typst:img:render *command-line-args*)}
+  pdf
+  {:doc "Compile Typst PDF for all or specified confs"
+   :task (apply cmd/pdf *command-line-args*)}
 
-  typst:html:export
-  {:doc "Export HTML from compiled Typst for a conf (default: developer)"
-   :task (apply cmd/typst:html:export *command-line-args*)}
+  img
+  {:doc "Render PNG images for all or specified confs"
+   :task (apply cmd/img *command-line-args*)}
 
-  resume:all:build
-  {:doc "Run full pipeline (yaml -> pdf -> img -> html) for a conf or 'all' (default: developer)"
-   :task (apply cmd/resume:all:build *command-line-args*)}}}
+  html
+  {:doc "Export HTML for all or specified confs"
+   :task (apply cmd/html *command-line-args*)}
+
+  list
+  {:doc "List available resume configs"
+   :task (apply cmd/list-confs *command-line-args*)}
+
+  test
+  {:doc "Run Clojure build pipeline unit tests"
+   :requires ([clojure.test :as t] [build-test])
+   :task (let [{:keys [fail error]} (t/run-tests 'build-test)]
+           (when (pos? (+ fail error))
+             (System/exit 1)))}
+
+  ;; Legacy aliases
+  resume:all:build  {:doc "Alias for build" :task (apply cmd/build *command-line-args*)}
+  yaml:data:build   {:doc "Alias for yaml"  :task (apply cmd/yaml *command-line-args*)}
+  typst:pdf:compile {:doc "Alias for pdf"   :task (apply cmd/pdf *command-line-args*)}
+  typst:img:render  {:doc "Alias for img"   :task (apply cmd/img *command-line-args*)}
+  typst:html:export {:doc "Alias for html"  :task (apply cmd/html *command-line-args*)}}}

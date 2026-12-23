@@ -1,0 +1,288 @@
+projects:
+- name: LOVE-LANG
+  description: The List-Oriented Virtualized Evaluator
+  summary: A metalanguage for spatiotemporal metaprogramming.
+  tags:
+  - programming-language
+  - developer
+  - programmer
+  date: March 2022 - Present
+  url: https://love-metalang.xyz
+- name: LOGOS COMPUTER
+  description: The Logiontic Growth & Observation System
+  summary: An Operating System for Human Life.
+  date: Jan 2020 - Dec 2026
+  url: https://joinlogos.club
+  tags:
+  - IT
+  - DESIGN
+- name: GIDEON
+  description: Structured Inference & AI Reasoning Platform
+  summary: Experimental inference workspace exploring formal languages, information-theoretic entropy, and AI agent alignment.
+  date: 2025 - Present
+  url: https://github.com/desirablesolutions/gideon
+  tags:
+  - RESEARCHER
+  - TECH
+  - DEVELOPER
+- name: PIANOTES
+  description: Interactive piano notation, practice ledger & harmonic study tool.
+  summary: A web-based piano practice companion and repertoire notebook built for sight-reading, voicings, and expressive phrasing.
+  date: Jan 2023 - Present
+  url: https://pianotes.whoisarepo.space
+theme:
+  margin:
+    top: 0.3in
+    bottom: 0.3in
+    left: 0.4in
+    right: 0.4in
+  font:
+    primary: Libre Baskerville
+    secondary: Libre Baskerville
+    tertiary: Libre Baskerville
+    size: 8pt
+    heading-size: 10pt
+    name-size: 18pt
+  color:
+    accent: '#f5e6a3'
+    text: '#000000'
+    link: '#ff5a86'
+    divider: '#cccccc'
+  spacing:
+    huge: 19.42pt
+    large: 12pt
+    medium: 7.42pt
+    small: 4.59pt
+    tiny: 2.83pt
+build:
+  version: v1.0
+  hash: 87d4b3a7
+  template: resume
+  generated-at: '2026-12-22T21:37:05.642859837-05:00'
+  status: generated
+skills:
+- visible: true
+  name: Cyber & Info Theory
+  level: 5
+  professions:
+  - RESEARCHER
+  - TECH
+  - DEVELOPER
+  keywords:
+  - information-theory
+  - formal-languages
+  - ai-alignment
+  - cybernetics
+  - security+
+  - pegn-grammars
+  - cryptography
+- visible: true
+  name: Programming
+  level: 4
+  professions:
+  - CSR
+  keywords:
+  - clojure
+  - typescript
+  - html/css
+  - python
+  - automation
+  - security
+  - technical
+- visible: true
+  name: Writing & Copy
+  level: 5
+  professions:
+  - WRITER
+  - MARKETER
+  keywords:
+  - editorial
+  - brand-voice
+  - technical-docs
+  - poetry
+  - longform
+  - microcopy
+  - storytelling
+- visible: true
+  name: Support & Leadership
+  level: 4
+  keywords:
+  - problem-solving
+  - research
+  - descalation
+  - morale
+  - humour
+  - team-work
+  - lead
+  - soft
+  professions:
+  - CSR
+experiences:
+- company: Desirable Solutions
+  position: Lead Developer
+  location: Orlando, FL
+  date: Jan 2021 - Present
+  summary: Architected unique web applications using Clojure, TypeScript, & Web Technologies, leading the SDLC from system, UI & spec design to production deployment for clients & Internal R+D.
+  url:
+    href: https://desirable.solutions
+- company: DellEMC
+  position: Technical Support Specialist
+  location: Lake Mary, FL
+  date: July 2018 - Feb 2019
+  summary: Diagnosed and resolved complex consumer, public, & business sector devices, configurations, and repairs. leveraged deep hardware knowledge daily to provide custom solutions for global clients.
+  url:
+    href: https://dellemc.com
+- company: Randstad
+  position: Client Accounts Specialist
+  location: Orlando, FL
+  date: Nov 2017 - July 2018
+  summary: Answered client's employees questions about Health Care Spending Accounts (HCSA) providing account guidance, managerial resolutions, and answers on specific account details at high accuracy daily.
+  url:
+    href: https://randstad.com
+- company: Kindred Hospice
+  position: Administrative Assistant
+  location: Atlanta, GA
+  date: June 2016 - Aug 2017
+  summary: Assisted as an intern with administrative tasks, and handled supply orders for the office and learned valuable Health Informatics facts in hospice care. Also took part in patient visitation & child bereavement counseling.
+  url:
+    href: https://www.gentivahsp.com/
+certifications:
+- tags:
+  - IT
+  - DEVELOPER
+  - CSR
+  name: Security+
+  description: CompTIA Certification
+  date: January 2027
+  location: WGU
+- tags:
+  - IT
+  - DEVELOPER
+  - CSR
+  name: Network+
+  description: CompTIA Certification
+  date: Jan 2027
+  location: WGU
+- tags:
+  - IT
+  - DEVELOPER
+  - CSR
+  name: A+
+  issuer: CompTIA
+  location: DellEMC
+  date: Aug 2020
+  description: CompTIA Certification
+- tags:
+  - IT
+  - DEVELOPER
+  - CSR
+  name: Project+
+  description: CompTIA Certification
+  date: May 2027
+  location: WGU
+education:
+- institution: Western Governors University
+  tags:
+  - ALL
+  studyType: Bachelor of Science
+  area: Cybersecurity & Information Assurance
+  score: In-progress
+  date: Jan 2024 - Present
+  summary: ''
+- institution: Southern New Hampshire University
+  studyType: Bachelor of Arts
+  area: Applied Mathematics
+  score: Graduated
+  date: Jan 2020 - July 2021
+  summary: ''
+  tags:
+  - RESEARCHER
+  - DEVELOPER
+  - TECH
+- institution: Bloom Institute of Technology
+  studyType: Vocational
+  area: Web Development
+  tags:
+  - DEVELOPER
+  - IT
+  - TECH
+  - DESIGN
+  - MARKETER
+  - RESEARCHER
+  - WRITER
+  score: Graduated
+  date: Jan 2020 - July 2021
+  summary: ''
+profiles:
+- visible: true
+  network: Github
+  username: arepodesir
+  icon: github
+  url:
+    href: https://github.com/arepodesir
+- visible: true
+  network: Linkedin
+  username: arepodesir
+  icon: linkedin
+  url:
+    href: https://linkedin.com/arepodesir
+- visible: true
+  network: Instagram
+  username: arepodesir
+  icon: instagram
+  url:
+    href: https://instagram.com/arepodesir
+- visible: true
+  network: Devto
+  username: arepodesir
+  icon: dev.to
+  url:
+    href: https://dev.to/arepodesir
+- visible: true
+  network: Upwork
+  username: arepodesir
+  icon: upwork
+  url:
+    href: https://upwork.com/arepodesir
+tag: RESEARCHER
+writings:
+- title: Cybernetics, Semiotics & Information Theory Compendium
+  kind: Research Synthesis
+  date: 2025 - 2026
+  publication: LOGOS-OS Theory
+  summary: Comparative synthesis of Shannon, Wiener, Bateson, Peirce, and Haitian systems thinkers on human-AI alignment.
+  url: https://logos.computer/theory
+- title: 'L.O.V.E.: List-Oriented Virtualized Evaluation'
+  kind: Technical Monograph & Spec
+  date: 2024 - 2026
+  publication: love-metalang.xyz
+  summary: Formal specification of distinction chambers, orthogonal sigils, and spatiotemporal metaprogramming.
+  url: https://love-metalang.xyz
+- title: The Teleological Manifesto
+  kind: Treatise & Longform Essay
+  date: '2025'
+  publication: LOGOS-OS Press
+  summary: Foundational treatise on attention sovereignty, cybernetic alignment, and humane software architecture.
+  url: https://logos.computer/manifesto
+languages:
+- name: Spanish
+  level: 3
+- name: French
+  level: 2
+- name: Haitian Creole
+  level: 3
+- name: English
+  level: 5
+contact:
+  name:
+    first: Arepo
+    last: Desir
+  email: arepodesir@gmail.com
+  phone: 678-310-9727
+  pronouns: she/her
+  location: Atlanta, GA
+  website: https://whoisarepo.me
+metadata:
+  mach: 1.0
+  profession: Researcher
+  description: Hello, world! I’m an independent researcher and systems architect working at the intersection of cybersecurity, information theory, formal languages, and AI alignment. Through LOVE-LANG (an orthogonal-sigil metalanguage with PEGN grammar validation and entropy analysis), LOGOS-OS, and Gideon, I investigate how formal distinction calculi, Peircean semiotics, and cybernetic feedback loops can make AI systems auditable and human-sovereign. Backed by Applied Mathematics training, CompTIA security credentials, and ongoing WGU Information Assurance studies, I’m seeking research collaborations and R&D roles.

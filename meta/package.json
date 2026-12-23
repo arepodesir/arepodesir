@@ -4,17 +4,19 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "bb resume:all:build",
-    "build:all": "bb resume:all:build all",
-    "yaml": "bb yaml:data:build",
-    "pdf": "bb typst:pdf:compile",
-    "img": "bb typst:img:render",
-    "html": "bb typst:html:export",
-    "yaml:data:build": "bb yaml:data:build",
-    "typst:pdf:compile": "bb typst:pdf:compile",
-    "typst:img:render": "bb typst:img:render",
-    "typst:html:export": "bb typst:html:export",
-    "resume:all:build": "bb resume:all:build"
+    "build": "bb build",
+    "build:all": "bb build all",
+    "yaml": "bb yaml",
+    "pdf": "bb pdf",
+    "img": "bb img",
+    "html": "bb html",
+    "list": "bb list",
+    "test": "bb test",
+    "yaml:data:build": "bb yaml",
+    "typst:pdf:compile": "bb pdf",
+    "typst:img:render": "bb img",
+    "typst:html:export": "bb html",
+    "resume:all:build": "bb build"
   },
   "devDependencies": {
     "@types/bun": "latest"
