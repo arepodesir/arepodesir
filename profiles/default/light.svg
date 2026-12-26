@@ -54,7 +54,7 @@
       <rect class="" x="0" y="0" width="504" height="280" fill="#060606" stroke="#252525" stroke-width="0" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#44475a">─</tspan><tspan fill="#bd93f9"> arepodesir@github </tspan><tspan fill="#44475a">─────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Uptime: </tspan><tspan fill="#6272a4">...................</tspan><tspan fill="#f8f8f2"> 12 years, 3 months, 23 days</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Uptime: </tspan><tspan fill="#6272a4">...................</tspan><tspan fill="#f8f8f2"> 12 years, 3 months, 25 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Location: </tspan><tspan fill="#6272a4">.....................................</tspan><tspan fill="#f8f8f2"> Reality</tspan></text>
 <text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Company: </tspan><tspan fill="#6272a4">.................................</tspan><tspan fill="#f8f8f2"> @whoisarepo </tspan></text>
 <text x="12" y="92" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Languages: </tspan><tspan fill="#6272a4">....</tspan><tspan fill="#f8f8f2"> HTML, Typst, TypeScript, Clojure, Shell</tspan></text>
@@ -64,7 +64,7 @@
 <text x="12" y="172" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. GitHub: </tspan><tspan fill="#6272a4">.........................</tspan><tspan fill="#f8f8f2"> github.com/arepodesir</tspan></text>
 <text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#44475a">─</tspan><tspan fill="#bd93f9"> GitHub Stats </tspan><tspan fill="#44475a">──────────────────────────────────────────</tspan></text>
 <text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Repos: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 7</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Stars: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 2</tspan></text>
-<text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Commits: </tspan><tspan fill="#6272a4">..........</tspan><tspan fill="#8be9fd"> 1,209</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Followers: </tspan><tspan fill="#6272a4">...........</tspan><tspan fill="#8be9fd"> 36</tspan></text>
+<text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Commits: </tspan><tspan fill="#6272a4">..........</tspan><tspan fill="#8be9fd"> 1,254</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Followers: </tspan><tspan fill="#6272a4">...........</tspan><tspan fill="#8be9fd"> 36</tspan></text>
 <text x="12" y="252" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Following: </tspan><tspan fill="#6272a4">........................................</tspan><tspan fill="#8be9fd"> 349</tspan></text>
   
     </g>
@@ -294,7 +294,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">0               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#ff00ff">81</tspan>               <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">0               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#ff00ff">84</tspan>               <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -325,7 +325,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#ff00ff">161</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#ff00ff">167</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -356,7 +356,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#ff00ff">242</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">0               </tspan><tspan fill="#e5e5e5">1               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#ff00ff">251</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -387,7 +387,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#e5e5e5">10              </tspan><tspan fill="#ff00ff">322</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#e5e5e5">10              </tspan><tspan fill="#ff00ff">334</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -418,7 +418,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#e5e5e5">12              </tspan><tspan fill="#ff00ff">403</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">2               </tspan><tspan fill="#e5e5e5">12              </tspan><tspan fill="#ff00ff">418</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -449,7 +449,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">14              </tspan><tspan fill="#ff00ff">484</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">14              </tspan><tspan fill="#ff00ff">502</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -480,7 +480,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">17              </tspan><tspan fill="#ff00ff">564</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">3               </tspan><tspan fill="#e5e5e5">17              </tspan><tspan fill="#ff00ff">585</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 0</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -511,7 +511,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">4               </tspan><tspan fill="#e5e5e5">19              </tspan><tspan fill="#ff00ff">645</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">4               </tspan><tspan fill="#e5e5e5">19              </tspan><tspan fill="#ff00ff">669</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -542,7 +542,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">4               </tspan><tspan fill="#e5e5e5">22              </tspan><tspan fill="#ff00ff">725</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">4               </tspan><tspan fill="#e5e5e5">22              </tspan><tspan fill="#ff00ff">752</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -573,7 +573,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">24              </tspan><tspan fill="#ff00ff">806</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">24              </tspan><tspan fill="#ff00ff">836</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -604,7 +604,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">26              </tspan><tspan fill="#ff00ff">887</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">1               </tspan><tspan fill="#e5e5e5">5               </tspan><tspan fill="#e5e5e5">26              </tspan><tspan fill="#ff00ff">920</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -635,7 +635,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">6               </tspan><tspan fill="#e5e5e5">29              </tspan><tspan fill="#ff00ff">967</tspan>              <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">6               </tspan><tspan fill="#e5e5e5">29              </tspan><tspan fill="#ff00ff">1003</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -666,7 +666,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">6               </tspan><tspan fill="#e5e5e5">31              </tspan><tspan fill="#ff00ff">1048</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">6               </tspan><tspan fill="#e5e5e5">31              </tspan><tspan fill="#ff00ff">1087</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -697,7 +697,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">34              </tspan><tspan fill="#ff00ff">1128</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">34              </tspan><tspan fill="#ff00ff">1170</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -728,7 +728,7 @@
     <text x="15" y="194"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="211"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">GITHUB METRICS</tspan>                                                   <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="228"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">Stars           </tspan><tspan fill="#8b949e">Repos           </tspan><tspan fill="#8b949e">Followers       </tspan><tspan fill="#8b949e">Activity</tspan>         <tspan fill="#30363d">│</tspan></text>
-    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">36              </tspan><tspan fill="#ff00ff">1209</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="15" y="245"><tspan fill="#30363d">│</tspan> <tspan fill="#ffbd2e">2               </tspan><tspan fill="#e5e5e5">7               </tspan><tspan fill="#e5e5e5">36              </tspan><tspan fill="#ff00ff">1254</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="262"><tspan fill="#30363d">│</tspan>                                                                  <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="279"><tspan fill="#30363d">│</tspan> <tspan fill="#39c5cf" font-weight="bold">TOP REPOSITORIES</tspan>                                                 <tspan fill="#30363d">│</tspan></text>
     <text x="15" y="296"><tspan fill="#30363d">│</tspan> <tspan fill="#8b949e">01</tspan> <tspan fill="#58a6ff">arepodesir                                   </tspan> <tspan fill="#ffbd2e">★ 1</tspan>    <tspan fill="#8b949e"> ⑂ 0</tspan>     <tspan fill="#30363d">│</tspan></text>
@@ -950,13 +950,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">0%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">0%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">0%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">0%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-1">
@@ -968,13 +968,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">1%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">2%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">2%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">1%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-2">
@@ -986,13 +986,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">3%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">5%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">4%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">2%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-3">
@@ -1004,13 +1004,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">4%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">7%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">6%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">3%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-4">
@@ -1022,13 +1022,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">5%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">9%</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">8%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">4%</tspan>                <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-5">
@@ -1040,13 +1040,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">7%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">12%</tspan>               <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">10%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">5%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-6">
@@ -1058,13 +1058,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">8%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">14%</tspan>               <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">12%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">6%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-7">
@@ -1076,13 +1076,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">9%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">16%</tspan>               <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">14%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">7%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-8">
@@ -1094,13 +1094,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">11%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">19%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">16%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">8%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-9">
@@ -1112,13 +1112,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">12%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">21%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">18%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">9%</tspan>               <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-10">
@@ -1130,13 +1130,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">13%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">23%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">20%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">10%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-11">
@@ -1148,13 +1148,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">15%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">26%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">22%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">11%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-12">
@@ -1166,13 +1166,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">16%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">28%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">24%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">12%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-13">
@@ -1184,13 +1184,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">17%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">30%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">26%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">13%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-14">
@@ -1202,13 +1202,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">19%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">33%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">28%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">14%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
   <g class="frame-15">
@@ -1220,13 +1220,13 @@
     <text x="20" y="109"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Over 65% of commits occur after 6 PM</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="126"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">★</tspan> <tspan fill="#e5e5e5" font-weight="bold">Flagship Project: arepodesir</tspan>                <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="143"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Concentrates 50% of all repository stars</tspan>    <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Sundays</tspan>                 <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="160"><tspan fill="#30363d">│</tspan>  <tspan fill="#ffbd2e">></tspan> <tspan fill="#e5e5e5" font-weight="bold">Peak Coding Cadence: Fridays</tspan>                 <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="177"><tspan fill="#30363d">│</tspan>    <tspan fill="#8b949e">Highest cumulative weekly commit throughp…</tspan>  <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="194"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="211"><tspan fill="#30363d">│</tspan>  <tspan fill="#39c5cf" font-weight="bold">TEMPORAL PRODUCTIVITY</tspan>                         <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="228"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Morning:   </tspan><tspan fill="#bd93f9">20%</tspan>    <tspan fill="#8b949e">Afternoon: </tspan><tspan fill="#bd93f9">35%</tspan>              <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="245"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Evening:   </tspan><tspan fill="#bd93f9">30%</tspan>    <tspan fill="#8b949e">Late Night:</tspan><tspan fill="#bd93f9">15%</tspan>              <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Sunday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="262"><tspan fill="#30363d">│</tspan>  <tspan fill="#8b949e">Peak Day:  </tspan><tspan fill="#ffbd2e">Friday</tspan>  <tspan fill="#8b949e">Month:     </tspan><tspan fill="#ffbd2e">December</tspan>        <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="279"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
 
@@ -1921,8 +1921,10 @@
 <rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:0.936s" x="707.909090909091" y="50" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#5e2f62"><title>2026-12-20: 14 contributions</title></rect>
 <rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:0.981s" x="707.909090909091" y="62.61363636363637" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#5e2f62"><title>2026-12-21: 8 contributions</title></rect>
 <rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:1.026s" x="707.909090909091" y="75.22727272727273" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#e894ef"><title>2026-12-22: 71 contributions</title></rect>
-<rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:1.071s" x="707.909090909091" y="87.8409090909091" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#301934"><title>2026-12-23: 3 contributions</title></rect>
+<rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:1.071s" x="707.909090909091" y="87.8409090909091" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#301934"><title>2026-12-23: 5 contributions</title></rect>
 <rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:1.116s" x="707.909090909091" y="100.45454545454547" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#161b22"><title>2026-12-24: 0 contributions</title></rect>
+<rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:1.161s" x="707.909090909091" y="113.06818181818183" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#ba71c0"><title>2026-12-25: 43 contributions</title></rect>
+<rect class="c-widget_afed9efb-9a09-402c-b948-770b2c7e6f14" style="animation-delay:1.206s" x="707.909090909091" y="125.68181818181819" width="10.090909090909092" height="10.090909090909092" rx="2.5" fill="#161b22"><title>2026-12-26: 0 contributions</title></rect>
 <text x="604.8409090909091" y="152.4" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="610.8409090909091" y="144.29545454545456" width="10.090909090909092" height="10.090909090909092" rx="2.2" fill="#161b22"/>
 <rect x="623.4545454545455" y="144.29545454545456" width="10.090909090909092" height="10.090909090909092" rx="2.2" fill="#301934"/>
@@ -1932,9 +1934,9 @@
 <rect x="673.909090909091" y="144.29545454545456" width="10.090909090909092" height="10.090909090909092" rx="2.2" fill="#e894ef"/>
 <text x="718" y="152.4" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="168.38636363636365" x2="740" y2="168.38636363636365" stroke="#060606" stroke-opacity="0.25"/>
-<text x="22" y="192.38636363636365" font-size="13" fill="#39d353"><tspan font-weight="700">1,209</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
-<text x="718" y="192.38636363636365" font-size="12" fill="#7d8590" text-anchor="end">Dec 21, 2025 &#8594; Dec 24, 2026</text>
-<text x="22" y="216.38636363636365" font-size="13" fill="#7d8590">current streak <tspan fill="#ff00ff" font-weight="700">12 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ff00ff" font-weight="700">13 days</tspan></text>
+<text x="22" y="192.38636363636365" font-size="13" fill="#39d353"><tspan font-weight="700">1,254</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="718" y="192.38636363636365" font-size="12" fill="#7d8590" text-anchor="end">Dec 21, 2025 &#8594; Dec 26, 2026</text>
+<text x="22" y="216.38636363636365" font-size="13" fill="#7d8590">current streak <tspan fill="#ff00ff" font-weight="700">1 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ff00ff" font-weight="700">13 days</tspan></text>
 <text x="718" y="216.38636363636365" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">72</tspan> on Nov 19, 2026</text>
 </svg>
   
