@@ -1,16 +1,14 @@
 {:projects
- [:logos-computer :love-lang :dr-kait-whitcomb],
+ [:logos-computer :love-metalang :dr-kait-whitcomb :cases],
  :theme :theme,
  :skills
  [:programming
   :c2b-systems
   :administration
-  :sales
-  :communications
-  :support-leadership],
+  :communications],
  :experiences
  [:desirable-solutions :dellemc :randstad :kindred-hospice],
- :certifications [:a :security :project :network],
+ :certifications [:a :security :network],
  :education
  [:western-governors-university
   :bloom-institute-of-technology

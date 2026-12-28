@@ -1,4 +1,12 @@
-{:pianotes {:name "PIANOTES"
+{
+  :cases {
+    :name "CASES"
+    :summary "A case management web application with user accounts, git-based content management, and analytics."
+    :description "Our public facing case mangament tool for clients and prospects."
+    :url "https://cases.desirablesolutions.online"
+    :date "September 2025 - Present"
+    }
+  :pianotes {:name "PIANOTES"
             :description "Interactive piano notation, practice ledger & harmonic study tool."
             :summary "A web-based piano practice companion and repertoire notebook built for sight-reading, voicings, and expressive phrasing."
             :date "Jan 2023 - Present"
@@ -10,11 +18,11 @@
   :date "Jan 2020 - Dec 2026",
   :url "https://joinlogos.club",
   :tags ["IT" "DESIGN"]},
- :love-lang
- {:name "LOVE-LANG",
+ :love-metalang
+ {:name "LOVE-METALANG",
   :description
   "The List-Oriented Virtualized Evaluator",
-  :summary "A metalanguage for spatiotemporal metaprogramming.",
+  :summary "A metalanguage for spatiotemporal, tactical metaprogramming.",
   :tags ["programming-language" "developer" "programmer"],
   :date "March 2022 - Present",
   :url "https://love-metalang.xyz"},

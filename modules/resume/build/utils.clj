@@ -9,7 +9,7 @@
   (str (fs/canonicalize (fs/parent (fs/parent *file*)))))
 
 (def repo-root
-  (str (fs/canonicalize (fs/parent root-dir))))
+  (str (fs/canonicalize (fs/parent (fs/parent root-dir)))))
 
 (def confs-dir (str root-dir "/confs"))
 (def data-dir (str root-dir "/data"))

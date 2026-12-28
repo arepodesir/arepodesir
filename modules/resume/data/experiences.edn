@@ -5,7 +5,7 @@
   :date "Jan 2021 - Present",
   :summary
   "Architected unique web applications using Clojure, TypeScript, & Web Technologies, leading the SDLC from system, UI & spec design to production deployment for clients & Internal R+D.",
-  :url {:href "https://desirable.solutions"}},
+  :url {:href "https://desirablesolutions.online"}},
  :dellemc
  {:company "DellEMC",
   :position "Technical Support Specialist",

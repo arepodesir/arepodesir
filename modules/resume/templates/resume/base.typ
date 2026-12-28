@@ -14,7 +14,8 @@
 
 #set par(
   justify: true,
-  leading: 0.45em,
+  leading: 1.0em,
+  spacing: 1.2em,
 )
 
 #set block(breakable: false)
