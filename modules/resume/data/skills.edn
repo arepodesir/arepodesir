@@ -1,4 +1,21 @@
-{:programming
+{
+  :troubleshooting
+  {
+    :visible true
+    :name "Troubleshooting"
+    :level 4
+    :professions ["IT"]
+    :keywords
+    [
+      "root cause analysis",
+      "customer care",
+      "hardware sympathy",
+      "debugging",
+      "recon",
+      "hardware/software"
+      ]
+    }
+  :programming
  {:visible true,
   :name "Programming",
   :level 4,

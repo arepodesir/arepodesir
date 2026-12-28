@@ -32,7 +32,7 @@
         :date "Jan 2022 - Dec  2026",
         :summary
         "A platform for humans to support other humans.",
-        :url "https://hope.whoisarepo.tech",
+        :url "https://hope.desirablesolutions.online",
         :tags ["CSR"]} ,
  :kpax
  {:name "KPAX",
@@ -43,13 +43,13 @@
   "A decentralized social governance platform and forum for political discourse & telemetry.",
   :url "https://kpax.whoisarepo.tech",
   :tags ["CSR"]},
- :gideon
- {:name "GIDEON"
-  :description "Structured Inference & AI Reasoning Platform"
-  :summary "Experimental inference workspace exploring formal languages, information-theoretic entropy, and AI agent alignment."
+ :translux
+ {:name "TRANSLUX"
+  :description "Queer rights & news meta-platform for postive change."
+  :summary "Queer rights & news meta-platform for postive change."
   :date "2025 - Present"
-  :url "https://github.com/desirablesolutions/gideon"
-  :tags ["RESEARCHER" "TECH" "DEVELOPER"]}
+  :url "https://translux.desirablesolutions.online"
+  :tags ["RESEARCHER" "HACKTIVIST" "DEVELOPER"]}
  :dr-kait-whitcomb
  {:name "DR KAIT WHITCOMB",
   :description "A custom, astro.js marketing website for an Oviedo Psychiatrist.",

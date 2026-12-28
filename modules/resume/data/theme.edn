@@ -4,8 +4,8 @@
  {:primary "Libre Baskerville",
   :secondary "Libre Baskerville",
   :tertiary "Libre Baskerville",
-  :size "8pt",
-  :heading-size "10pt",
+  :size "10pt",
+  :heading-size "12pt",
   :name-size "18pt"},
  :color
  {:accent "#f5e6a3",

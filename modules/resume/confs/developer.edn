@@ -1,10 +1,10 @@
 {:projects
- [:logos-computer :love-lang :hope :dr-kait-whitcomb],
+ [:logos-computer :love-metalang :hope :translux :cases :dr-kait-whitcomb],
  :theme :theme,
  :skills
  [:programming
   :c2b-systems
-  :administration 
+  :administration
   :support-leadership],
  :experiences
  [:desirable-solutions :dellemc :randstad :kindred-hospice],

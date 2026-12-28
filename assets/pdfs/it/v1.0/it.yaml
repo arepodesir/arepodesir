@@ -39,8 +39,8 @@ theme:
     primary: Libre Baskerville
     secondary: Libre Baskerville
     tertiary: Libre Baskerville
-    size: 8pt
-    heading-size: 10pt
+    size: 10pt
+    heading-size: 12pt
     name-size: 18pt
   color:
     accent: '#f5e6a3'
@@ -59,18 +59,17 @@ build:
   status: generated
 skills:
 - visible: true
-  name: Programming
+  name: Troubleshooting
   level: 4
   professions:
-  - CSR
+  - IT
   keywords:
-  - clojure
-  - typescript
-  - html/css
-  - python
-  - automation
-  - security
-  - technical
+  - root cause analysis
+  - customer care
+  - hardware sympathy
+  - debugging
+  - recon
+  - hardware/software
 - visible: true
   name: C2B Systems
   level: 5
@@ -191,14 +190,14 @@ education:
   studyType: Vocational
   area: Web Development
   score: Graduated
-  date: Jan 2020 - July 2021
+  date: Aug 2015 - May 2016
   summary: ''
   tags:
   - ''
 - institution: Southern New Hampshire University
   studyType: Bachelor of Arts
   area: Applied Mathematics
-  score: Graduated
+  score: Discontinued
   date: Jan 2020 - July 2021
   summary: ''
   tags:
@@ -206,8 +205,8 @@ education:
   - DEVELOPER
   - TECH
 - institution: Oglethorpe Univeristy
-  studyType: Vocational
-  area: Web Development
+  studyType: Bachelor of Science
+  area: Computational Psychology
   score: Graduated
   date: Jan 2020 - July 2021
   summary: ''
@@ -217,7 +216,7 @@ education:
   studyType: STEM
   area: Web Development
   score: Graduated
-  date: Jan 2020 - July 2021
+  date: Aug 2012 - July 2015
   summary: ''
   tags:
   - ''
