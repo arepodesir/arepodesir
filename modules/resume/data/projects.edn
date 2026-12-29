@@ -45,8 +45,8 @@
   :tags ["CSR"]},
  :translux
  {:name "TRANSLUX"
-  :description "Queer rights & news meta-platform for postive change."
-  :summary "Queer rights & news meta-platform for postive change."
+  :description "A Queer rights & news meta-platform for community change."
+  :summary "A micro social-media platform for monitoring human rights discussion and news for the Queer community."
   :date "2025 - Present"
   :url "https://translux.desirablesolutions.online"
   :tags ["RESEARCHER" "HACKTIVIST" "DEVELOPER"]}

@@ -21,12 +21,12 @@ projects:
   definition: An client-first, international political forum
   date: Jan 2022 - Dec  2026
   summary: A platform for humans to support other humans.
-  url: https://hope.whoisarepo.tech
+  url: https://hope.desirablesolutions.online
   tags:
   - CSR
 - name: TRANSLUX
-  description: Queer rights & news meta-platform for postive change.
-  summary: Experimental inference workspace exploring formal languages, information-theoretic entropy, and AI agent alignment.
+  description: A Queer rights & news meta-platform for community change.
+  summary: A micro social-media platform for monitoring human rights discussion and news for the Queer community.
   date: 2025 - Present
   url: https://translux.desirablesolutions.online
   tags:
@@ -56,8 +56,8 @@ theme:
     primary: Libre Baskerville
     secondary: Libre Baskerville
     tertiary: Libre Baskerville
-    size: 8pt
-    heading-size: 10pt
+    size: 10pt
+    heading-size: 12pt
     name-size: 18pt
   color:
     accent: '#f5e6a3'
@@ -191,6 +191,14 @@ certifications:
   date: Jan 2027
   location: WGU
 education:
+- institution: The Gwinnett School of Mathematics, Science & Technology
+  studyType: STEM
+  area: Web Development
+  score: Graduated
+  date: Aug 2012 - July 2015
+  summary: ''
+  tags:
+  - DEVELOPER
 - institution: Western Governors University
   tags:
   - ALL
@@ -213,40 +221,16 @@ education:
   score: Graduated
   date: Jan 2020 - July 2021
   summary: ''
-- institution: Grayson Highschool
-  studyType: Vocational
-  area: Web Development
-  score: Graduated
-  date: Jan 2020 - July 2021
-  summary: ''
-  tags:
-  - ''
 - institution: Southern New Hampshire University
   studyType: Bachelor of Arts
   area: Applied Mathematics
-  score: Graduated
+  score: Discontinued
   date: Jan 2020 - July 2021
   summary: ''
   tags:
   - RESEARCHER
   - DEVELOPER
   - TECH
-- institution: Oglethorpe Univeristy
-  studyType: Vocational
-  area: Web Development
-  score: Graduated
-  date: Jan 2020 - July 2021
-  summary: ''
-  tags:
-  - ''
-- institution: The Gwinnett School of Mathematics, Science & Technology
-  studyType: STEM
-  area: Web Development
-  score: Graduated
-  date: Jan 2020 - July 2021
-  summary: ''
-  tags:
-  - ''
 profiles:
 - visible: true
   network: Github

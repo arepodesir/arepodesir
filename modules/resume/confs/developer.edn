@@ -10,12 +10,11 @@
  [:desirable-solutions :dellemc :randstad :kindred-hospice],
  :certifications [:a :security :project :network],
  :education
- [:western-governors-university
+ [:the-gwinnett-school-of-mathematics-science-technology
+  :western-governors-university
   :bloom-institute-of-technology
-  :grayson-highschool
   :southern-new-hampshire-university
-  :oglethorpe-univeristy
-  :the-gwinnett-school-of-mathematics-science-technology],
+  ],
  :profiles [:github :linkedin :instagram :devto :upwork],
  :tag "DEVELOPER",
  :languages [:spanish :french :haitian-creole :english],
