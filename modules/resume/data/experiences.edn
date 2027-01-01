@@ -1,4 +1,6 @@
-{:desirable-solutions
+{:grayson-highschool {}
+ :st-stephens-presbyterian-church {} 
+ :desirable-solutions
  {:company "Desirable Solutions",
   :position "Lead Developer",
   :location "Orlando, FL",

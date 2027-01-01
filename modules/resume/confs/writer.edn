@@ -1,15 +1,19 @@
 {:projects
  [:logos-computer :love-lang :dr-kait-whitcomb :hope],
  :writings
- [:teleological-manifesto :clinical-brand-copy :cybernetic-compendium :love-metalang-spec],
+ [:teleological-manifesto 
+  :clinical-brand-copy 
+  :cybernetic-compendium 
+  :love-metalang-spec],
  :poems
- [:phaneron-canticle :quiet-machine :haiti-luminance],
+ [:who-is-arepo :butterscotch-icecream :vase],
  :theme :theme,
  :skills
  [:editorial-copy
   :communications
+  :poetry 
   :digital-marketing
-  :design-systems],
+],
  :experiences
  [:desirable-solutions :dellemc :randstad :kindred-hospice],
  :certifications [:a :security :project :network],

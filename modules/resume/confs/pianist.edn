@@ -1,11 +1,10 @@
 {:projects
- [:logos-computer :love-lang :pianotes],
+ [:logos-computer :love-metalang :pianotes],
  :scores
- [:kyrie-lumiere
+ [:the-office
+  :doxology
   :gloria-haiti
   :sanctus-nocturne
-  :agnus-dei-grace
-  :magnificat-solemn
   :ave-verum-echo],
  :theme :theme,
  :skills
